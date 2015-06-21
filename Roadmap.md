@@ -1,6 +1,6 @@
 - [x] create web site
 - [ ] model backend database
 - [ ] create PHP backend project
-- [ ] create Maven Mojo to upload test results
+- [X] create Maven Mojo to upload test results
 - [ ] create Matrix Summary Table
 - [ ] create Project Summary Table
