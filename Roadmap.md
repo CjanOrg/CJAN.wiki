@@ -4,6 +4,8 @@
 - [X] create Maven Mojo to upload test results
 - [X] create Matrix Summary Table
 - [X] create Project Summary Table
-- [ ] write minimum of tests
-- [ ] publish
+- [X] write minimum of tests
+- [X] publish
+- [X] gather feedback
+- [ ] allow artefacts to be marked as failure or success, even with no tests
 - [ ] gather feedback
